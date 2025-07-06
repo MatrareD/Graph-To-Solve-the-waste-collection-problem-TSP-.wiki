@@ -3,3 +3,4 @@
 ![Naive algorithm](https://github.com/user-attachments/assets/de2fb36a-5a39)
 ![VDP](https://github.com/user-attachments/assets/dbc08f17-d8be-4683-94b0-216eae970251)4329-8ed9-d6a63313ea31)
 ![First relevant method](https://github.com/user-attachments/assets/8fccaefb-bc0a-4074-bc47-e11b8a5abcb3)
+![ACO](https://github.com/user-attachments/assets/4f5aa308-b8b8-4686-a541-b826b8d11eb5)
